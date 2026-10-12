@@ -1,34 +1,37 @@
-# 🎓 YÖK Tez Botu Premium (Web Scraping Tool)
+# 🎓 YÖK Tez Botu Premium (Web Scraping & Academic Reading Suite)
 
-YÖK Ulusal Tez Merkezi'ndeki açık erişimli akademik tez künyelerini ve özetlerini otomatik olarak tarayan, analiz eden ve yapılandırılmış bir Excel/CSV veritabanına dönüştüren profesyonel bir Python otomasyon aracıdır.
+YÖK Ulusal Tez Merkezi'ndeki açık erişimli akademik tez künyelerini otomatik olarak tarayan, onaran, Zotero/Mendeley uyumlu `.bib` formatına dönüştüren ve "Akademik Okuma Odası" ile araştırmalarınıza konfor katan profesyonel bir Python otomasyon aracıdır.
 
-Bu araç, özellikle literatür taraması aşamasında olan yüksek lisans ve doktora öğrencileri ile akademisyenlerin manuel veri kopyalama yükünü ortadan kaldırmak için geliştirilmiştir.
+Bu araç, literatür taraması aşamasında olan yüksek lisans ve doktora öğrencileri ile akademisyenlerin manuel veri toplama ve düzenleme yükünü ortadan kaldırmak için geliştirilmiştir.
 
-## ✨ Öne Çıkan Özellikler
-* **Kapsamlı Veri Çekimi:** Tez No, Yazar, Yıl, Danışman, Üniversite/Enstitü, Konu, Dil vb. temel künye bilgileri.
-* **İsteğe Bağlı Ekstra Veriler:** Türkçe Özet, İngilizce Özet ve Atıf bilgilerini sekme okuma (toggle) mantığıyla çekebilme.
-* **Zırhlı Kayıt Mekanizması:** Excel (`openpyxl`) yazma hatalarına sebep olan görünmez web karakterlerini (NULL bytes, kontrol karakterleri) Regex ile otomatik temizleme.
-* **Acil Kurtarma (B Planı):** Excel dosyasının açık unutulması veya beklenmedik kilitlenmeler durumunda verileri anında UTF-8 formatlı `.csv` dosyasına yedekleme.
-* **Modern ve İnteraktif Arayüz:** CustomTkinter ile tasarlanmış, canlı işlem konsoluna sahip koyu tema (dark mode) arayüz.
+## ✨ Öne Çıkan Özellikler (v4.6)
+* **Kapsamlı Veri Çekimi:** Tez No, Tez Adı, İngilizce Adı, Yazar, Yıl, Tür, Dil, Konu, Üniversite, Enstitü, Anabilim Dalı, Bilim Dalı ve Danışman bilgileri.
+* **Akademik Okuma Odası:** Yüklediğiniz veritabanı dosyalarını şık bir e-posta istemcisi düzeninde inceleme, satır aralarında hızlı navigasyon (▲/▼) ve tek tıkla künye kopyalama.
+* **Gelişmiş Filtreleme ve Canlı Arama:** Türkçe karakter uyumlu (`I, i, ş, ğ, ö, ü`) akıllı arama motoru ve "Ara" butonu/Enter tetiklemeli optimize edilmiş filtreleme altyapısı.
+* **Zotero & Mendeley Entegrasyonu:** İşaretlenen tezleri doğrudan BibTeX (`.bib`) formatına dönüştürme.
+* **Premium Excel Raporlama:** Başlıkların renklendirildiği, hücre genişliklerinin optimize edildiği ve matris/geçmiş denetim izi barındıran profesyonel Excel çıktıları ve otomatik dosya açma onayı.
+* **Modern Arayüz:** CustomTkinter ile tasarlanmış koyu tema (dark mode) arayüz, akıllı kaydırma çubuğu sıfırlama ve her bileşende aktif ToolTip (İpucu Baloncuğu) desteği.
 
 ## 🛠️ Kullanılan Teknolojiler
 * **Python 3.x**
-* **Arayüz (GUI):** CustomTkinter
-* **Web Otomasyonu:** Selenium WebDriver (Chrome Debugging Port)
-* **Veri İşleme:** Pandas, Regex (`re`), Openpyxl
+* **Arayüz (GUI):** CustomTkinter[cite: 8]
+* **Web Otomasyonu:** Selenium WebDriver (Chrome Debugging Port)[cite: 8]
+* **Veri İşleme & Raporlama:** Pandas, Regex (`re`), Openpyxl[cite: 8]
+* **Görsel İşleme:** Pillow[cite: 8]
 
 ## 🚀 Kurulum ve Çalıştırma
 
 Geliştirici ortamında çalıştırmak için:
-1. Depoyu klonlayın: `git clone https://github.com/KULLANICI_ADINIZ/yok-tez-botu.git`
-2. Gerekli kütüphaneleri yükleyin: `pip install -r requirements.txt`
-3. Chrome tarayıcınızı hata ayıklama moduyla (debugging port) başlatın (Kılavuz program arayüzünde mevcuttur).
+1. Depoyu klonlayın: `git clone https://github.com/muallimun/yok-tez-botu.git`
+2. Gerekli kütüphaneleri yükleyin: `pip install -r requirements.txt`[cite: 7]
+3. Chrome tarayıcınızı hata ayıklama moduyla (debugging port) başlatın.
 4. Uygulamayı çalıştırın: `python yok_tez_bot.py`
 
+*Not: Son kullanıcılar için paketlenmiş `.exe` kurulum dosyası [muallimun.net](https://www.muallimun.com) üzerinden edinilebilir.*[cite: 7]
 
 ## ⚖️ Yasal Uyarı ve Sorumluluk Reddi
-Bu yazılım, araştırmacılara kolaylık sağlamak amacıyla geliştirilmiş **ücretsiz ve açık kaynaklı** bir otomasyon aracıdır. 
-Programın kullanımından, YÖK sunucularında oluşturulan anlık trafikten ve çekilen verilerin (KVKK ve Telif Hakları kapsamında) saklanması/dağıtılmasından tamamen son kullanıcı sorumludur. Proje, hedef web sitesinin arayüz güncellemelerine karşı bir çalışma garantisi sunmaz ("As-Is" olarak sağlanır).
+Bu yazılım, araştırmacılara kolaylık sağlamak amacıyla geliştirilmiş **ücretsiz ve açık kaynaklı** bir otomasyon aracıdır[cite: 7]. 
+Programın kullanımından, YÖK sunucularında oluşturulan anlık trafikten ve çekilen verilerin (KVKK ve Telif Hakları kapsamında) saklanmasından tamamen son kullanıcı sorumludur[cite: 7].
 
 ---
-**Geliştirici:** | **Yayıncı:** muallimun.net
+**Geliştirici & Yayıncı:** muallimun.net[cite: 7]

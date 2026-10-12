@@ -1,8 +1,8 @@
-; YÖK Tez Botu Premium v3.6 - Inno Setup Script
+; YÖK Tez Botu Premium v4.6 - Inno Setup Script
 ; Yayıncı: muallimun.net
 
 #define MyAppName "YÖK Tez Botu Premium"
-#define MyAppVersion "3.6"
+#define MyAppVersion "4.6"
 #define MyAppPublisher "muallimun.net"
 #define MyAppExeName "YOK_Tez_Premium.exe"
 
@@ -22,7 +22,7 @@ AllowNoIcons=yes
 
 ; Oluşacak Setup.exe dosyasının SİZİN bilgisayarınızda kaydedileceği yer ve adı
 OutputDir=E:\python_denemeleri\yok_tez_bot
-OutputBaseFilename=YOK_Tez_Bot_Premium_Setup_v3.6
+OutputBaseFilename=YOK_Tez_Bot_Premium_Setup
 
 ; Setup'ın kendi ikonu
 SetupIconFile=E:\python_denemeleri\yok_tez_bot\icon.ico
