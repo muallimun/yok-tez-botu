@@ -1,0 +1,8 @@
+.venv_build/
+build/
+dist/
+YOK_Tez_Premium/
+__pycache__/
+*.bak
+*.spec
+*.exe
